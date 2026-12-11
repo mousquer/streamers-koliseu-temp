@@ -33,10 +33,20 @@
     "message": "",
     "keyword": "koliseuold",
     "channels": [
-      { "platform": "twitch", "login": "alabanft",  "name": "AlabaNFT" },
-      { "platform": "kick",   "login": "alabanft",  "name": "AlabaNFT" },
-      { "platform": "kick",   "login": "motoboyrj", "name": "MotoboyRJ" },
-      { "platform": "kick",   "login": "tioboi",    "name": "Tio Boi" }
+      { "platform": "twitch", "login": "alabanft",        "name": "AlabaNFT" },
+      { "platform": "twitch", "login": "bedaz_",          "name": "bedaz_" },
+      { "platform": "twitch", "login": "heyafro",         "name": "Heyafro" },
+      { "platform": "kick",   "login": "heyafro",         "name": "Heyafro" },
+      { "platform": "twitch", "login": "koliseuservers",  "name": "KoliseuServers" },
+      { "platform": "twitch", "login": "magraonft",       "name": "magraonft" },
+      { "platform": "kick",   "login": "magraonft",       "name": "magraonft" },
+      { "platform": "kick",   "login": "motoboyrj",       "name": "MotoboyRJ" },
+      { "platform": "twitch", "login": "ronesjunior",     "name": "Rones Junior" },
+      { "platform": "twitch", "login": "roneyzor",        "name": "roneyzor" },
+      { "platform": "twitch", "login": "sauronknight1",   "name": "SauronKnight" },
+      { "platform": "twitch", "login": "teylera",         "name": "Teylera" },
+      { "platform": "twitch", "login": "tioboitibia",     "name": "Tio Boi" },
+      { "platform": "twitch", "login": "zyoon_007",       "name": "zyoon" }
     ]
   }
 }
