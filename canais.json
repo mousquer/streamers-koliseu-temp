@@ -28,5 +28,15 @@
     { "platform": "kick",   "login": "zaaplives",     "name": "Zaaplives" },
     { "platform": "twitch", "login": "japatvshow",    "name": "JapaTvShow" },
     { "platform": "twitch", "login": "4lotus",        "name": "4Lotus" }
-  ]
+  ],
+  "old": {
+    "message": "",
+    "keyword": "koliseuold",
+    "channels": [
+      { "platform": "twitch", "login": "alabanft",  "name": "AlabaNFT" },
+      { "platform": "kick",   "login": "alabanft",  "name": "AlabaNFT" },
+      { "platform": "kick",   "login": "motoboyrj", "name": "MotoboyRJ" },
+      { "platform": "kick",   "login": "tioboi",    "name": "Tio Boi" }
+    ]
+  }
 }

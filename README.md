@@ -28,6 +28,11 @@ Acrescente `"active": false` na linha dele. Para voltar, apague esse pedaço.
 { "platform": "twitch", "login": "phziin_stx", "name": "Phziin", "active": false },
 ```
 
+### Streamers do KoliseuOLD (aba azul, versão 1.1.0 em diante)
+
+Ficam no bloco `"old"`, no fim do arquivo, com as mesmas regras. Para a live contar, o título precisa ter
+**KoliseuOld**. Quem já está na lista do KoliseuOT e abrir live com KoliseuOld no título aparece lá sozinho.
+
 ### Aviso para todo mundo
 
 Escreva no campo `"message"` lá em cima (até 200 caracteres). Ex.: `"message": "War hoje às 21h!"`.
