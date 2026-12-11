@@ -3,9 +3,6 @@
   "message": "",
   "keyword": "koliseuot",
   "channels": [
-    { "platform": "twitch", "login": "amandaays",     "name": "Amandaays" },
-    { "platform": "twitch", "login": "arqueirodkt",   "name": "Arqueiro Dkt" },
-    { "platform": "kick",   "login": "arqueirodkt",   "name": "Arqueiro Dkt" },
     { "platform": "twitch", "login": "caiotalla",     "name": "Caio Talla" },
     { "platform": "twitch", "login": "heyafro",       "name": "heyafro" },
     { "platform": "twitch", "login": "kiko_alucardi", "name": "Kiko Alucardi" },
@@ -25,9 +22,7 @@
     { "platform": "twitch", "login": "welljacob",     "name": "welljacob" },
     { "platform": "twitch", "login": "ygoorxxx",      "name": "Ygorxxx" },
     { "platform": "twitch", "login": "zaaplives",     "name": "Zaaplives" },
-    { "platform": "kick",   "login": "zaaplives",     "name": "Zaaplives" },
-    { "platform": "twitch", "login": "japatvshow",    "name": "JapaTvShow" },
-    { "platform": "twitch", "login": "4lotus",        "name": "4Lotus" }
+    { "platform": "kick",   "login": "zaaplives",     "name": "Zaaplives" }
   ],
   "old": {
     "message": "",
