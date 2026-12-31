@@ -9,6 +9,9 @@
     { "platform": "twitch", "login": "koliseuservers", "name": "KoliseuServers" },
     { "platform": "twitch", "login": "luucca1993",     "name": "Luucca1993" },
     { "platform": "kick",   "login": "luccaa1993",     "name": "Luucca1993" },
+    { "platform": "twitch", "login": "manuzeenha",     "name": "ManuzeenhA" },
+    { "platform": "kick",   "login": "manuzeenha",     "name": "ManuzeenhA" },
+    { "platform": "twitch", "login": "meegazork",      "name": "Meegazork" },
     { "platform": "kick",   "login": "motoboyrj",      "name": "motoboyrj_" },
     { "platform": "twitch", "login": "mousquer",       "name": "Mousquer" },
     { "platform": "twitch", "login": "romulons",       "name": "Romulons" },
@@ -17,6 +20,8 @@
     { "platform": "twitch", "login": "sauronknight1",  "name": "sauronknight1" },
     { "platform": "twitch", "login": "sirneriss",      "name": "Sir Neriss" },
     { "platform": "kick",   "login": "sirneriss",      "name": "Sir Neriss" },
+    { "platform": "twitch", "login": "solameento",     "name": "Solameento" },
+    { "platform": "kick",   "login": "solameento",     "name": "Solameento" },
     { "platform": "twitch", "login": "superzezao1",    "name": "SuperZezao1" },
     { "platform": "kick",   "login": "superzezao1",    "name": "SuperZezao1" },
     { "platform": "twitch", "login": "teylera",        "name": "teylera" },
@@ -38,13 +43,15 @@
       { "platform": "twitch", "login": "magraonft",     "name": "magraonft" },
       { "platform": "kick",   "login": "magraonft",     "name": "magraonft" },
       { "platform": "twitch", "login": "mcallax",       "name": "mcallax" },
+      { "platform": "twitch", "login": "meegazork",     "name": "Meegazork" },
       { "platform": "kick",   "login": "motoboyrj",     "name": "MotoboyRJ" },
       { "platform": "twitch", "login": "ronesjunior",   "name": "Rones Junior" },
       { "platform": "twitch", "login": "sauronknight1", "name": "SauronKnight" },
       { "platform": "twitch", "login": "sirneriss",     "name": "Sir Neriss" },
       { "platform": "kick",   "login": "sirneriss",     "name": "Sir Neriss" },
       { "platform": "twitch", "login": "teylera",       "name": "Teylera" },
-      { "platform": "twitch", "login": "tioboitibia",   "name": "Tio Boi" }
+      { "platform": "twitch", "login": "tioboitibia",   "name": "Tio Boi" },
+      { "platform": "twitch", "login": "welljacob",     "name": "welljacob" }
     ]
   }
 }
